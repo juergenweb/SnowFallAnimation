@@ -1,7 +1,11 @@
 /**
  * Snow Theme - Add beautiful snowfall effect to any website
  * https://github.com/ddosnotification/snow-theme
+ * Copyright (c) 2024 ZeX
  * MIT License
+ *
+ * Modified for the SnowFallAnimation module for ProcessWire by Jürgen Kern
+ * https://github.com/juergenweb/SnowFallAnimation
  */
 (function() {
 
@@ -133,4 +137,4 @@
 
     };
 
-})();
+})();

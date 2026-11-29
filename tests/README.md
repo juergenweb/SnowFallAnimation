@@ -47,6 +47,17 @@ If PHPUnit is installed in the module folder instead (`composer.json` and `vendo
 The JavaScript tests run against `snow.js` and `snow.min.js`, so the minified file must be
 rebuilt after every change of `snow.js`.
 
+## Automatic tests on GitHub (GitHub Actions)
+
+`.github/workflows/tests.yml` runs the PHPUnit tests on GitHub with PHP 8.1, 8.2, 8.3, 8.4 and 8.5
+on every push to `main`, on every pull request and manually ("Actions" tab > "Tests" > "Run workflow").
+Composer installs the PHPUnit version that fits each PHP version (8.1: PHPUnit 10.5, 8.2: PHPUnit 11,
+8.3 and newer: PHPUnit 12).
+
+Deprecations and notices that are triggered by `SnowFallAnimation.module` make the tests fail, so new
+deprecations in future PHP versions are found early. The results are shown in the "Actions" tab of the
+repository.
+
 ## Browser tests (Playwright)
 
 `e2e/snowfall.spec.js` opens a real page of your website in Chromium (desktop and mobile) and checks:

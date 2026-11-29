@@ -1,5 +1,10 @@
 /**
-CSS file for the SnowfallAnimation module
+ * CSS file for the SnowFallAnimation module
+ *
+ * The styles are taken from Snow Theme - Add beautiful snowfall effect to any website
+ * https://github.com/ddosnotification/snow-theme
+ * Copyright (c) 2024 ZeX
+ * MIT License
  */
 
 .snowflake {
@@ -35,4 +40,4 @@ CSS file for the SnowfallAnimation module
     height: 100%;
     pointer-events: none;
     z-index: 999999;
-}
+}

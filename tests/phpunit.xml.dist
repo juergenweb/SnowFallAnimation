@@ -5,12 +5,23 @@
          colors="true"
          cacheDirectory=".phpunit.cache"
          failOnWarning="true"
-         failOnRisky="true">
+         failOnRisky="true"
+         failOnDeprecation="true"
+         failOnNotice="true"
+         displayDetailsOnTestsThatTriggerDeprecations="true"
+         displayDetailsOnTestsThatTriggerNotices="true"
+         displayDetailsOnTestsThatTriggerWarnings="true">
     <testsuites>
         <testsuite name="SnowFallAnimation">
             <directory>Unit</directory>
         </testsuite>
     </testsuites>
+    <!-- deprecations and notices in the module code make the tests fail (e.g. new deprecations in PHP 8.5) -->
+    <source>
+        <include>
+            <file>../SnowFallAnimation.module</file>
+        </include>
+    </source>
     <php>
         <ini name="date.timezone" value="Europe/Vienna"/>
         <ini name="error_reporting" value="-1"/>

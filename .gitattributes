@@ -12,6 +12,9 @@
 # Images for the README (the README loads them directly from GitHub)
 /images export-ignore
 
+# GitHub Actions workflows
+/.github export-ignore
+
 # Git configuration files
 /.gitattributes export-ignore
 /.gitignore export-ignore
